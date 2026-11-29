@@ -7,4 +7,4 @@
 ## Репозиторий
 
 Перед сдачей добавьте сюда ссылку на свой репозиторий `ono-tebe-nado-ad`.
-https://github.com/artemboldirew/ono-tebe-nado-ad
+https://github.com/wusdly/ono-tebe-nado
